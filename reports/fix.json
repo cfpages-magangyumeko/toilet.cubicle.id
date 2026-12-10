@@ -1,0 +1,5984 @@
+{
+  "site": "https://toilet.cubicle.id",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/author",
+      "score": 45,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "meta_description",
+        "soft_404"
+      ]
+    },
+    {
+      "url": "/berita-kami",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth"
+      ]
+    },
+    {
+      "url": "/cubicle-toilet-phenolic-board",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth"
+      ]
+    },
+    {
+      "url": "/cubicle-toilet-pvc",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth"
+      ]
+    },
+    {
+      "url": "/cubicle-type-premium",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth"
+      ]
+    },
+    {
+      "url": "/cubicle-type-single-door",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth"
+      ]
+    },
+    {
+      "url": "/cubicle-type-standar",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth"
+      ]
+    },
+    {
+      "url": "/cubicle-type-two-tone",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth"
+      ]
+    },
+    {
+      "url": "/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "title"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-aceh-barat-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-aceh-barat-daya-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-aceh-besar-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-aceh-jaya-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-aceh-selatan-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-aceh-singkil-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-aceh-tamiang-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-aceh-tengah-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-aceh-tenggara-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-aceh-timur-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-aceh-utara-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-agam-sumatra-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-alor-nusa-tenggara-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-ambon-maluku",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-asahan-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-asmat-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-badung-bali",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-balangan-kalimantan-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-balikpapan-kalimantan-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-banda-aceh-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bandar-lampung-lampung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bandung-barat-jawa-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bandung-jawa-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-banggai-kepulauan-sulawesi-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-banggai-laut-sulawesi-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-banggai-sulawesi-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bangka-bangka-belitung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bangka-barat-bangka-belitung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bangka-selatan-bangka-belitung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bangka-tengah-bangka-belitung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bangkalan-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bangli-bali",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-banjar-jawa-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-banjar-kalimantan-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-banjarbaru-kalimantan-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-banjarmasin-kalimantan-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-banjarnegara-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bantaeng-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bantul-yogyakarta",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-banyuasin-sumatra-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-banyumas-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-banyuwangi-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-barito-kuala-kalimantan-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-barito-selatan-kalimantan-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-barito-timur-kalimantan-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-barito-utara-kalimantan-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-barru-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-batam-kepulauan-riau",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-batang-hari-jambi",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-batang-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-batu-bara-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-batu-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bau-bau-sulawesi-tenggara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bekasi-jawa-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-belitung-bangka-belitung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-belitung-timur-bangka-belitung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-belu-nusa-tenggara-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bener-meriah-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bengkalis-riau",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bengkayang-kalimantan-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bengkulu-bengkulu",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bengkulu-selatan-bengkulu",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bengkulu-tengah-bengkulu",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bengkulu-utara-bengkulu",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-berau-kalimantan-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-biak-numfor-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bima-nusa-tenggara-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-binjai-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bintan-kepulauan-riau",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bireuen-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bitung-sulawesi-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-blitar-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-blora-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-boalemo-gorontalo",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bogor-jawa-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bojonegoro-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bolaang-mongondow-selatan-sulawesi-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bolaang-mongondow-sulawesi-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bolaang-mongondow-timur-sulawesi-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bolaang-mongondow-utara-sulawesi-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bombana-sulawesi-tenggara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bondowoso-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bone-bolango-gorontalo",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bone-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bontang-kalimantan-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-boven-digoel-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-boyolali-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-brebes-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bukittinggi-sumatra-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-buleleng-bali",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bulukumba-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bulungan-kalimantan-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-bungo-jambi",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-buol-sulawesi-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-buru-maluku",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-buru-selatan-maluku",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-buton-selatan-sulawesi-tenggara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-buton-sulawesi-tenggara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-buton-tengah-sulawesi-tenggara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-buton-utara-sulawesi-tenggara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-ciamis-jawa-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-cianjur-jawa-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-cilacap-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-cilegon-banten",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-cimahi-jawa-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-cirebon-jawa-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-dairi-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-deiyai-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-deli-serdang-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-demak-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-denpasar-bali",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-depok-jawa-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-dharmasraya-sumatra-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-dogiyai-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-dompu-nusa-tenggara-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-donggala-sulawesi-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-dumai-riau",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-empat-lawang-sumatra-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-ende-nusa-tenggara-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-enrekang-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-fakfak-papua-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-flores-timur-nusa-tenggara-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-garut-jawa-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-gayo-lues-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-gianyar-bali",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-gorontalo-gorontalo",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-gorontalo-utara-gorontalo",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-gowa-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-gresik-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-grobogan-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-gunung-kidul-yogyakarta",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-gunung-mas-kalimantan-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-gunungsitoli-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-halmahera-barat-maluku-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-halmahera-selatan-maluku-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-halmahera-tengah-maluku-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-halmahera-timur-maluku-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-halmahera-utara-maluku-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-hulu-sungai-selatan-kalimantan-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-hulu-sungai-tengah-kalimantan-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-hulu-sungai-utara-kalimantan-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-humbang-hasundutan-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-indragiri-hilir-riau",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-indragiri-hulu-riau",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-indramayu-jawa-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-intan-jaya-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-jakarta-barat-dki-jakarta",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-jakarta-pusat-dki-jakarta",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-jakarta-selatan-dki-jakarta",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-jakarta-timur-dki-jakarta",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-jakarta-utara-dki-jakarta",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-jambi-jambi",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-jayapura-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-jayawijaya-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-jember-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-jembrana-bali",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-jeneponto-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-jepara-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-jogja-yogyakarta",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-jombang-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kaimana-papua-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kampar-riau",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kapuas-hulu-kalimantan-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kapuas-kalimantan-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-karanganyar-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-karangasem-bali",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-karawang-jawa-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-karimun-kepulauan-riau",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-karo-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-katingan-kalimantan-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kaur-bengkulu",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kayong-utara-kalimantan-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kebumen-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kediri-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-keerom-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kendal-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kendari-sulawesi-tenggara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kepahiang-bengkulu",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kepulauan-anambas-kepulauan-riau",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kepulauan-aru-maluku",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kepulauan-mentawai-sumatra-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kepulauan-meranti-riau",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kepulauan-sangihe-sulawesi-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kepulauan-selayar-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kepulauan-seribu-dki-jakarta",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kepulauan-siau-tagulandang-biaro-sitaro-sulawesi-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kepulauan-sula-maluku-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kepulauan-talaud-sulawesi-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kepulauan-tanimbar-maluku-tenggara-barat-maluku",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kepulauan-yapen-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kerinci-jambi",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-ketapang-kalimantan-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-klaten-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-klungkung-bali",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kolaka-sulawesi-tenggara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kolaka-timur-sulawesi-tenggara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kolaka-utara-sulawesi-tenggara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-konawe-kepulauan-sulawesi-tenggara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-konawe-selatan-sulawesi-tenggara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-konawe-sulawesi-tenggara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-konawe-utara-sulawesi-tenggara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kotabaru-kalimantan-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kotamobagu-sulawesi-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kotawaringin-barat-kalimantan-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kotawaringin-timur-kalimantan-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kuantan-singingi-riau",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kubu-raya-kalimantan-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kudus-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kulon-progo-yogyakarta",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kuningan-jawa-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kupang-nusa-tenggara-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kutai-barat-kalimantan-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kutai-kartanegara-kalimantan-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-kutai-timur-kalimantan-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-labuhanbatu-selatan-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-labuhanbatu-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-labuhanbatu-utara-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-lahat-sumatra-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-lamandau-kalimantan-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-lamongan-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-lampung-barat-lampung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-lampung-selatan-lampung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-lampung-tengah-lampung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-lampung-timur-lampung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-lampung-utara-lampung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-landak-kalimantan-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-langkat-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-langsa-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-lanny-jaya-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-lebak-banten",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-lebong-bengkulu",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-lembata-nusa-tenggara-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-lhokseumawe-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-lima-puluh-kota-sumatra-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-lingga-kepulauan-riau",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-lombok-barat-nusa-tenggara-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-lombok-tengah-nusa-tenggara-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-lombok-timur-nusa-tenggara-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-lombok-utara-nusa-tenggara-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-lubuk-linggau-sumatra-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-lumajang-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-luwu-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-luwu-timur-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-luwu-utara-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-madiun-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-magelang-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-magetan-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-mahakam-ulu-kalimantan-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-majalengka-jawa-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-majene-sulawesi-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-makassar-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-malaka-nusa-tenggara-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-malang-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-malinau-kalimantan-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-maluku-barat-daya-maluku",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-maluku-tengah-maluku",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-maluku-tenggara-maluku",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-mamasa-sulawesi-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-mamberamo-raya-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-mamberamo-tengah-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-mamuju-sulawesi-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-mamuju-tengah-sulawesi-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-manado-sulawesi-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-mandailing-natal-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-manggarai-barat-nusa-tenggara-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-manggarai-nusa-tenggara-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-manggarai-timur-nusa-tenggara-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-manokwari-papua-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-manokwari-selatan-papua-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-mappi-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-maros-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-mataram-nusa-tenggara-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-maybrat-papua-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-medan-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-melawi-kalimantan-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-mempawah-kalimantan-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-merangin-jambi",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-merauke-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-mesuji-lampung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-metro-lampung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-mimika-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-minahasa-selatan-sulawesi-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-minahasa-sulawesi-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-minahasa-tenggara-sulawesi-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-minahasa-utara-sulawesi-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-mojokerto-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-morowali-sulawesi-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-morowali-utara-sulawesi-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-muara-enim-sumatra-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-muaro-jambi-jambi",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-muko-muko-bengkulu",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-muna-barat-sulawesi-tenggara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-muna-sulawesi-tenggara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-murung-raya-kalimantan-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-musi-banyuasin-sumatra-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-musi-rawas-sumatra-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-musi-rawas-utara-sumatra-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-nabire-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-nagan-raya-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-nagekeo-nusa-tenggara-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-natuna-kepulauan-riau",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-nduga-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-ngada-nusa-tenggara-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-nganjuk-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-ngawi-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-nias-barat-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-nias-selatan-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-nias-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-nias-utara-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-nunukan-kalimantan-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-ogan-ilir-sumatra-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-ogan-komering-ilir-sumatra-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-ogan-komering-ulu-selatan-sumatra-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-ogan-komering-ulu-sumatra-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-ogan-komering-ulu-timur-sumatra-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pacitan-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-padang-lawas-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-padang-lawas-utara-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-padang-panjang-sumatra-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-padang-pariaman-sumatra-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-padang-sidempuan-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-padang-sumatra-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pagar-alam-sumatra-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pakpak-bharat-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-palangka-raya-kalimantan-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-palembang-sumatra-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-palopo-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-palu-sulawesi-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pamekasan-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pandeglang-banten",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pangandaran-jawa-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pangkajene-kepulauan-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pangkal-pinang-bangka-belitung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-paniai-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-parepare-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pariaman-sumatra-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-parigi-moutong-sulawesi-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pasaman-barat-sumatra-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pasaman-sumatra-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pasangkayu-mamuju-utara-sulawesi-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-paser-kalimantan-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pasuruan-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pati-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-payakumbuh-sumatra-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pegunungan-arfak-papua-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pegunungan-bintang-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pekalongan-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pekanbaru-riau",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pelalawan-riau",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pemalang-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pematang-siantar-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-penajam-paser-utara-kalimantan-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-penukal-abab-lematang-ilir-sumatra-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pesawaran-lampung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pesisir-barat-lampung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pesisir-selatan-sumatra-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pidie-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pidie-jaya-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pinrang-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pohuwato-gorontalo",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-polewali-mandar-sulawesi-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-ponorogo-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pontianak-kalimantan-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-poso-sulawesi-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-prabumulih-sumatra-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pringsewu-lampung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-probolinggo-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pulang-pisau-kalimantan-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pulau-morotai-maluku-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-pulau-taliabu-maluku-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-puncak-jaya-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-puncak-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-purbalingga-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-purwakarta-jawa-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-purworejo-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-raja-ampat-papua-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-rejang-lebong-bengkulu",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-rembang-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-rokan-hilir-riau",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-rokan-hulu-riau",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-rote-ndao-nusa-tenggara-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sabang-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sabu-raijua-nusa-tenggara-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-salatiga-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-samarinda-kalimantan-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sambas-kalimantan-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-samosir-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sampang-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sanggau-kalimantan-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sarmi-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sarolangun-jambi",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sawah-lunto-sumatra-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sekadau-kalimantan-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-seluma-bengkulu",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-semarang-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-seram-bagian-barat-maluku",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-seram-bagian-timur-maluku",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-serang-banten",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-serdang-bedagai-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-seruyan-kalimantan-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-siak-riau",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sibolga-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sidenreng-rappang-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sidoarjo-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sigi-sulawesi-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sijunjung-sumatra-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sikka-nusa-tenggara-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-simalungun-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-simeulue-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-singkawang-kalimantan-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sinjai-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sintang-kalimantan-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-situbondo-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sleman-yogyakarta",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-solok-selatan-sumatra-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-solok-sumatra-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-soppeng-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sorong-papua-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sorong-selatan-papua-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sragen-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-subang-jawa-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-subulussalam-aceh",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sukabumi-jawa-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sukamara-kalimantan-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sukoharjo-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sumba-barat-daya-nusa-tenggara-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sumba-barat-nusa-tenggara-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sumba-tengah-nusa-tenggara-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sumba-timur-nusa-tenggara-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sumbawa-barat-nusa-tenggara-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sumbawa-nusa-tenggara-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sumedang-jawa-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sumenep-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-sungaipenuh-jambi",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-supiori-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-surabaya-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-surakarta-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tabalong-kalimantan-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tabanan-bali",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-takalar-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tambrauw-papua-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tana-tidung-kalimantan-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tana-toraja-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tanah-bumbu-kalimantan-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tanah-datar-sumatra-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tanah-laut-kalimantan-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tangerang-banten",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tangerang-selatan-banten",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tanggamus-lampung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tanjung-balai-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tanjung-jabung-barat-jambi",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tanjung-jabung-timur-jambi",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tanjung-pinang-kepulauan-riau",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tapanuli-selatan-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tapanuli-tengah-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tapanuli-utara-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tapin-kalimantan-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tarakan-kalimantan-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tasikmalaya-jawa-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tebing-tinggi-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tebo-jambi",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tegal-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-teluk-bintuni-papua-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-teluk-wondama-papua-barat",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-temanggung-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-ternate-maluku-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tidore-kepulauan-maluku-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-timor-tengah-selatan-nusa-tenggara-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-timor-tengah-utara-nusa-tenggara-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-toba-samosir-sumatra-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tojo-una-una-sulawesi-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-toli-toli-sulawesi-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tolikara-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tomohon-sulawesi-utara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-toraja-utara-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-trenggalek-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tual-maluku",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tuban-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tulang-bawang-barat-lampung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tulang-bawang-lampung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-tulungagung-jawa-timur",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-wajo-sulawesi-selatan",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-wakatobi-sulawesi-tenggara",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-waropen-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-way-kanan-lampung",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-wonogiri-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-wonosobo-jawa-tengah",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-yahukimo-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/kota/kubikel-toilet-di-yalimo-papua",
+      "score": 71,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/wp-json/",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    }
+  ]
+}
